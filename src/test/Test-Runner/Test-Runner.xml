@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Test Runner Suite">
+    <test name="End to end Test">
+        <classes>
+            <class name="General_Store_Tests.Test01_Signup"/>
+            <class name="General_Store_Tests.Test02_HomePage"/>
+            <class name="General_Store_Tests.Test03_Cart"/>
+            <class name="General_Store_Tests.Test04_WebView"/>
+        </classes>
+    </test>
+</suite>
